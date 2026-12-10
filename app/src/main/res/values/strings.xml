@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Pickora</string>
+    <string name="welcome_title">Welcome to Pickora</string>
+    <string name="welcome_subtitle">Pick a category and build your perfect list</string>
+    <string name="full_name">Full name</string>
+    <string name="email_address">Email address</string>
+    <string name="choose_category">Choose a category</string>
+    <string name="favorite_color">Favorite color</string>
+    <string name="browse_items">Browse Items</string>
+    <string name="back">Back</string>
+    <string name="back_to_products">Back to Products</string>
+    <string name="name_required">Name is required</string>
+    <string name="valid_email_required">Enter a valid email address</string>
+    <string name="category_products">%1$s</string>
+    <string name="select_items">Tap Add to include an item in your order</string>
+    <string name="filter_by_category">Choose items category</string>
+    <string name="add">Add</string>
+    <string name="checkout">Checkout and Pay</string>
+    <string name="checkout_with_count">Checkout and Pay (%1$d)</string>
+    <string name="item_added">%1$s added</string>
+    <string name="product_load_error">Unable to load item data</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="customer_details">Customer: %1$s\nEmail: %2$s</string>
+    <string name="selected_items">Selected items</string>
+    <string name="category_line">Category: %1$s</string>
+    <string name="total_format">Total: %,.2f JOD</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="order_confirmed">Order confirmed. Thank you!</string>
+    <string name="product_image">Item image</string>
+    <string name="purple">Purple</string>
+    <string name="teal">Teal</string>
+    <string name="rose">Rose</string>
+    <string name="orange">Orange</string>
+    <string-array name="product_categories">
+        <item>Cars</item>
+        <item>Books</item>
+        <item>Programming Languages</item>
+        <item>Games</item>
+    </string-array>
+</resources>

@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Corolla",
+    "description": "Reliable compact sedan with excellent fuel economy.",
+    "category": "Cars",
+    "image": "item_001",
+    "price": 18500
+  },
+  {
+    "id": 2,
+    "name": "Honda Civic",
+    "description": "Comfortable modern sedan for everyday driving.",
+    "category": "Cars",
+    "image": "item_002",
+    "price": 22500
+  },
+  {
+    "id": 3,
+    "name": "Tesla Model 3",
+    "description": "Electric sedan with advanced technology.",
+    "category": "Cars",
+    "image": "item_003",
+    "price": 32000
+  },
+  {
+    "id": 4,
+    "name": "Ford Mustang",
+    "description": "Iconic sports coupe with powerful performance.",
+    "category": "Cars",
+    "image": "item_004",
+    "price": 45000
+  },
+  {
+    "id": 5,
+    "name": "Jeep Wrangler",
+    "description": "Rugged four-wheel drive for outdoor adventures.",
+    "category": "Cars",
+    "image": "item_005",
+    "price": 48000
+  },
+  {
+    "id": 6,
+    "name": "BMW 3 Series",
+    "description": "Premium sport sedan with refined handling.",
+    "category": "Cars",
+    "image": "item_006",
+    "price": 52000
+  },
+  {
+    "id": 7,
+    "name": "Mercedes C-Class",
+    "description": "Luxury sedan with a comfortable interior.",
+    "category": "Cars",
+    "image": "item_007",
+    "price": 58000
+  },
+  {
+    "id": 8,
+    "name": "Hyundai Elantra",
+    "description": "Efficient sedan with practical features.",
+    "category": "Cars",
+    "image": "item_008",
+    "price": 17500
+  },
+  {
+    "id": 9,
+    "name": "Kia Sportage",
+    "description": "Versatile compact SUV for families.",
+    "category": "Cars",
+    "image": "item_009",
+    "price": 24500
+  },
+  {
+    "id": 10,
+    "name": "Nissan Patrol",
+    "description": "Large capable SUV built for tough roads.",
+    "category": "Cars",
+    "image": "item_010",
+    "price": 72000
+  },
+  {
+    "id": 11,
+    "name": "Mazda CX-5",
+    "description": "Stylish crossover with responsive handling.",
+    "category": "Cars",
+    "image": "item_011",
+    "price": 27500
+  },
+  {
+    "id": 12,
+    "name": "Volkswagen Golf",
+    "description": "Compact hatchback with a premium feel.",
+    "category": "Cars",
+    "image": "item_012",
+    "price": 23000
+  },
+  {
+    "id": 13,
+    "name": "Range Rover Evoque",
+    "description": "Compact luxury SUV with distinctive design.",
+    "category": "Cars",
+    "image": "item_013",
+    "price": 55000
+  },
+  {
+    "id": 14,
+    "name": "Chevrolet Camaro",
+    "description": "Bold performance coupe with sporty styling.",
+    "category": "Cars",
+    "image": "item_014",
+    "price": 49000
+  },
+  {
+    "id": 15,
+    "name": "Lexus RX",
+    "description": "Quiet luxury crossover with smooth performance.",
+    "category": "Cars",
+    "image": "item_015",
+    "price": 62000
+  },
+  {
+    "id": 16,
+    "name": "The Alchemist",
+    "description": "An inspiring novel about dreams, purpose, and personal journeys.",
+    "category": "Books",
+    "image": "item_016",
+    "price": 8.5
+  },
+  {
+    "id": 17,
+    "name": "1984",
+    "description": "A classic dystopian novel about power, surveillance, and freedom.",
+    "category": "Books",
+    "image": "item_017",
+    "price": 7
+  },
+  {
+    "id": 18,
+    "name": "Pride and Prejudice",
+    "description": "A timeless story of love, society, and personal growth.",
+    "category": "Books",
+    "image": "item_018",
+    "price": 6.5
+  },
+  {
+    "id": 19,
+    "name": "The Hobbit",
+    "description": "A fantasy adventure through a world of courage and discovery.",
+    "category": "Books",
+    "image": "item_019",
+    "price": 9.5
+  },
+  {
+    "id": 20,
+    "name": "Atomic Habits",
+    "description": "A practical guide to building good habits and lasting change.",
+    "category": "Books",
+    "image": "item_020",
+    "price": 12
+  },
+  {
+    "id": 21,
+    "name": "Clean Code",
+    "description": "A software development guide to writing readable maintainable code.",
+    "category": "Books",
+    "image": "item_021",
+    "price": 18
+  },
+  {
+    "id": 22,
+    "name": "The Pragmatic Programmer",
+    "description": "Practical lessons for becoming a thoughtful software developer.",
+    "category": "Books",
+    "image": "item_022",
+    "price": 19.5
+  },
+  {
+    "id": 23,
+    "name": "Java: The Complete Reference",
+    "description": "A detailed reference for learning and using the Java language.",
+    "category": "Books",
+    "image": "item_023",
+    "price": 22
+  },
+  {
+    "id": 24,
+    "name": "Head First Design Patterns",
+    "description": "A visual introduction to common software design patterns.",
+    "category": "Books",
+    "image": "item_024",
+    "price": 21
+  },
+  {
+    "id": 25,
+    "name": "Android Programming",
+    "description": "A practical guide to creating modern Android applications.",
+    "category": "Books",
+    "image": "item_025",
+    "price": 20
+  },
+  {
+    "id": 26,
+    "name": "Data Structures and Algorithms",
+    "description": "Core computer science concepts explained with practical examples.",
+    "category": "Books",
+    "image": "item_026",
+    "price": 17.5
+  },
+  {
+    "id": 27,
+    "name": "Introduction to AI",
+    "description": "An accessible overview of artificial intelligence and its uses.",
+    "category": "Books",
+    "image": "item_027",
+    "price": 15
+  },
+  {
+    "id": 28,
+    "name": "The Psychology of Money",
+    "description": "Lessons about behavior, wealth, and financial decisions.",
+    "category": "Books",
+    "image": "item_028",
+    "price": 11.5
+  },
+  {
+    "id": 29,
+    "name": "Deep Work",
+    "description": "Strategies for focused work in a distracted world.",
+    "category": "Books",
+    "image": "item_029",
+    "price": 10
+  },
+  {
+    "id": 30,
+    "name": "English Grammar in Use",
+    "description": "A clear self-study reference for improving English grammar.",
+    "category": "Books",
+    "image": "item_030",
+    "price": 9
+  },
+  {
+    "id": 31,
+    "name": "Java",
+    "description": "Object-oriented language widely used for Android and enterprise apps.",
+    "category": "Programming Languages",
+    "image": "item_031",
+    "price": 18
+  },
+  {
+    "id": 32,
+    "name": "Python",
+    "description": "Readable general-purpose language popular in AI and data science.",
+    "category": "Programming Languages",
+    "image": "item_032",
+    "price": 16
+  },
+  {
+    "id": 33,
+    "name": "Kotlin",
+    "description": "Modern concise language officially supported for Android.",
+    "category": "Programming Languages",
+    "image": "item_033",
+    "price": 18
+  },
+  {
+    "id": 34,
+    "name": "JavaScript",
+    "description": "Core language for interactive web applications.",
+    "category": "Programming Languages",
+    "image": "item_034",
+    "price": 15
+  },
+  {
+    "id": 35,
+    "name": "C++",
+    "description": "High-performance language for systems and games.",
+    "category": "Programming Languages",
+    "image": "item_035",
+    "price": 22
+  },
+  {
+    "id": 36,
+    "name": "C#",
+    "description": "Modern language for .NET applications and Unity games.",
+    "category": "Programming Languages",
+    "image": "item_036",
+    "price": 20
+  },
+  {
+    "id": 37,
+    "name": "Swift",
+    "description": "Apple language for iOS and macOS development.",
+    "category": "Programming Languages",
+    "image": "item_037",
+    "price": 22
+  },
+  {
+    "id": 38,
+    "name": "Go",
+    "description": "Simple compiled language designed for scalable services.",
+    "category": "Programming Languages",
+    "image": "item_038",
+    "price": 19
+  },
+  {
+    "id": 39,
+    "name": "Rust",
+    "description": "Memory-safe systems language with strong performance.",
+    "category": "Programming Languages",
+    "image": "item_039",
+    "price": 24
+  },
+  {
+    "id": 40,
+    "name": "PHP",
+    "description": "Server-side language used by many websites.",
+    "category": "Programming Languages",
+    "image": "item_040",
+    "price": 14
+  },
+  {
+    "id": 41,
+    "name": "Ruby",
+    "description": "Expressive language known for productive web development.",
+    "category": "Programming Languages",
+    "image": "item_041",
+    "price": 16
+  },
+  {
+    "id": 42,
+    "name": "Dart",
+    "description": "Language behind Flutter multiplatform applications.",
+    "category": "Programming Languages",
+    "image": "item_042",
+    "price": 18
+  },
+  {
+    "id": 43,
+    "name": "TypeScript",
+    "description": "Typed JavaScript for large maintainable projects.",
+    "category": "Programming Languages",
+    "image": "item_043",
+    "price": 18
+  },
+  {
+    "id": 44,
+    "name": "R",
+    "description": "Statistical programming language for data analysis.",
+    "category": "Programming Languages",
+    "image": "item_044",
+    "price": 17
+  },
+  {
+    "id": 45,
+    "name": "SQL",
+    "description": "Essential language for querying relational databases.",
+    "category": "Programming Languages",
+    "image": "item_045",
+    "price": 14
+  },
+  {
+    "id": 46,
+    "name": "Minecraft",
+    "description": "Creative sandbox game about building and exploration.",
+    "category": "Games",
+    "image": "item_046",
+    "price": 19
+  },
+  {
+    "id": 47,
+    "name": "Fortnite",
+    "description": "Fast online action and battle royale game.",
+    "category": "Games",
+    "image": "item_047",
+    "price": 8
+  },
+  {
+    "id": 48,
+    "name": "EA Sports FC",
+    "description": "Competitive football simulation with global teams.",
+    "category": "Games",
+    "image": "item_048",
+    "price": 45
+  },
+  {
+    "id": 49,
+    "name": "Rocket League",
+    "description": "High-energy football played with rocket-powered cars.",
+    "category": "Games",
+    "image": "item_049",
+    "price": 7
+  },
+  {
+    "id": 50,
+    "name": "Chess",
+    "description": "Classic strategy board game for two players.",
+    "category": "Games",
+    "image": "item_050",
+    "price": 8
+  },
+  {
+    "id": 51,
+    "name": "Monopoly",
+    "description": "Property trading board game for family and friends.",
+    "category": "Games",
+    "image": "item_051",
+    "price": 18
+  },
+  {
+    "id": 52,
+    "name": "UNO",
+    "description": "Quick colorful card game with simple rules.",
+    "category": "Games",
+    "image": "item_052",
+    "price": 6
+  },
+  {
+    "id": 53,
+    "name": "Need for Speed",
+    "description": "Arcade racing game with fast cars and customization.",
+    "category": "Games",
+    "image": "item_053",
+    "price": 28
+  },
+  {
+    "id": 54,
+    "name": "The Sims",
+    "description": "Life simulation game focused on creativity and stories.",
+    "category": "Games",
+    "image": "item_054",
+    "price": 12
+  },
+  {
+    "id": 55,
+    "name": "Among Us",
+    "description": "Social deduction game for groups of players.",
+    "category": "Games",
+    "image": "item_055",
+    "price": 4
+  },
+  {
+    "id": 56,
+    "name": "Fall Guys",
+    "description": "Colorful multiplayer obstacle-course competition.",
+    "category": "Games",
+    "image": "item_056",
+    "price": 8
+  },
+  {
+    "id": 57,
+    "name": "Sudoku",
+    "description": "Number puzzle game for logic and concentration.",
+    "category": "Games",
+    "image": "item_057",
+    "price": 3
+  },
+  {
+    "id": 58,
+    "name": "Scrabble",
+    "description": "Word-building board game that tests vocabulary.",
+    "category": "Games",
+    "image": "item_058",
+    "price": 15
+  },
+  {
+    "id": 59,
+    "name": "Clash Royale",
+    "description": "Real-time strategy game with collectible cards.",
+    "category": "Games",
+    "image": "item_059",
+    "price": 8
+  },
+  {
+    "id": 60,
+    "name": "Mario Kart",
+    "description": "Fun kart racing game with imaginative tracks.",
+    "category": "Games",
+    "image": "item_060",
+    "price": 45
+  }
+]
