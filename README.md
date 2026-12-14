@@ -2,6 +2,20 @@
 
 Pickora is a Java/XML Android item-management application built for Project 1.
 
+## 📸 Screenshots
+
+| User Info | Items | Order Summary |
+|:---:|:---:|:---:|
+| <img src="screenshots/user-info.png" width="250"/> | <img src="screenshots/items.png" width="250"/> | <img src="screenshots/summary.png" width="250"/> |
+
+## 🎬 Demo
+
+<img src="screenshots/demo.gif" width="270"/>
+
+## 📦 Download
+
+Get the latest APK from the [Releases](../../releases) page.
+
 ## Features
 
 - Three Android activities: user information, item selection, and order summary.
